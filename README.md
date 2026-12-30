@@ -8,15 +8,15 @@ Mechatronics engineer from Nigeria. I work on robotics, sensing and automation f
 
 ## Featured project
 
-### [Mobile Corrosion Monitoring Robot](https://github.com/Joegom2004/corrosion-monitoring-robot)
+### [Mobile Corrosion Monitoring Robot](https://github.com/josephagom/corrosion-monitoring-robot)
 
 A low-cost, magnetic-wheeled robot that checks the outside of carbon steel pipes for corrosion in three ways: a camera, a metal-loss element and a humidity sensor. I designed the chassis in SolidWorks, built the electronics around an Arduino Nano and an ESP32-CAM, and wrote the ESP32-CAM firmware and the Python dashboard that drives the robot and combines the readings into one status.
 
-<a href="https://github.com/Joegom2004/corrosion-monitoring-robot"><img src="https://raw.githubusercontent.com/Joegom2004/corrosion-monitoring-robot/main/docs/images/prototype.jpg" alt="The finished robot beside its open chassis, showing the electronics and magnetic wheels" width="640"></a>
+<a href="https://github.com/josephagom/corrosion-monitoring-robot"><img src="https://raw.githubusercontent.com/josephagom/corrosion-monitoring-robot/main/docs/images/prototype.jpg" alt="The finished robot beside its open chassis, showing the electronics and magnetic wheels" width="640"></a>
 
 ## Also here
 
-- [MTE Quiz App](https://github.com/Joegom2004/mte-quiz-app): a Python and SQLite revision app with 555 questions across 26 mechatronics courses.
+- [MTE Quiz App](https://github.com/josephagom/mte-quiz-app): a Python and SQLite revision app with 555 questions across 26 mechatronics courses.
 
 ## Tools I use
 
